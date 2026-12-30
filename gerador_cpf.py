@@ -11,7 +11,6 @@ while True:
     qtd = int(qtd)
 
     for _ in range(qtd):
-
         # montando os dígitos de um CPF
         nove_digitos = ''
         for _ in range(9):
